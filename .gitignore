@@ -1,0 +1,158 @@
+############################################
+# Android / Gradle / NDK 项目 .gitignore    #
+# 根据本仓库结构补充完善                     #
+############################################
+
+# IntelliJ / Android Studio
+*.iml
+.idea/
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+
+# Gradle
+.gradle/
+/local.properties
+local.properties
+/build
+*/build/
+!gradle/wrapper/gradle-wrapper.jar
+*.lock
+*.log
+.gradletasknamecache
+
+# Android 构建输出
+*.apk
+*.aab
+*.aar
+*.ap_ 
+captures/
+/captures
+*/reports/
+*/test-results/
+*/lint-results*/
+*/lint/intermediates/
+*/lint/partialResults/
+
+# NDK / 外部构建
+.externalNativeBuild/
+.cxx/
+*/.cxx/
+build.ninja
+*.ninja_deps
+*.ninja_log
+
+# C/C++ / 目标文件
+*.o
+*.obj
+*.so
+*.dll
+*.dylib
+*.a
+*.lib
+*.exe
+*.out
+*.stackdump
+*.pdb
+*.sym
+*.dmp
+
+# CMake 相关
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+*.cmake
+
+# 编译数据库 / 语言服务器缓存
+compile_commands.json
+.ccls-cache/
+.clangd/
+compile_flags.txt
+
+# 中间产物目录（根据当前仓库结构补充）
+**/generated/
+**/intermediates/
+**/outputs/
+**/tmp/
+**/navigation_json/
+**/merged_res/
+**/merged_native_libs/
+**/merged_jni_libs/
+**/merged_shaders/
+**/merged_java_res/
+**/incremental/
+**/tmp/
+
+# OpenCV / sdk 模块构建输出
+opencv/build/
+sdk/native/build/
+libcxx_helper/build/
+
+# 日志与内存分析
+*.hprof
+*.heap
+*.gcda
+*.gcno
+*.profraw
+*.profdata
+callgrind.*
+massif.*
+
+# Python (如果有辅助脚本)
+__pycache__/
+*.py[cod]
+*.pyo
+venv/
+.venv/
+.env
+.python-version
+*.ipynb_checkpoints
+
+# ONNX 模型（若需要提交则删除此行）
+*.onnx
+# 如需保留特定模型: !app/src/main/assets/models/depth_estimation.onnx
+
+# 操作系统 / 编辑器杂项
+.DS_Store
+Thumbs.db
+ehthumbs.db
+*.swp
+*.swo
+*.tmp
+*.bak
+*.orig
+*.rej
+*.crash
+
+# Java / Kotlin 生成
+*.class
+*/javadoc/
+
+# 密钥文件（按需保留或提交）
+*.keystore
+*.jks
+*.pem
+*.crt
+*.der
+
+# 其他缓存
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+coverage/
+htmlcov/
+*.coverage
+*.cov
+*.lcov
+
+# 若需强制跟踪某些被忽略文件，可使用 !
+# 示例: !models/important_model.onnx
+# 示例: !JniLibs/arm64-v8a/libcustom.so （如果需要提交自研 so）
+
+# 保留 wrapper jar
+# !gradle/wrapper/gradle-wrapper.jar 已在上方声明
+
